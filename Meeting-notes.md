@@ -1,6 +1,10 @@
 ## 24.09
 
+* Small table without Seq2Seq
 
+* Implement Seq2Seq
+
+* Rerun with Seq2Seq
 
 ## 22.08
 
